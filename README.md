@@ -36,6 +36,15 @@
 - 利用技巧
 - 后渗透
 
+### 🎯 [CTF 练习 (CTF-Practice)](./CTF-Practice/)
+- Pwn（二进制漏洞利用）
+- Reverse（逆向工程）
+- Web（Web 安全）
+- Crypto（密码学）
+- Forensics（取证）
+- Misc（杂项）
+- Steganography（隐写术）
+
 ### 🔧 [工具与技能 (Tools-Skills)](./Tools-Skills/)
 - Wireshark 网络分析
 - Burp Suite
@@ -49,6 +58,7 @@
 - [ ] 网络安全基础
 - [ ] 系统安全基础
 - [ ] 渗透测试实战
+- [ ] CTF 竞赛练习
 
 ## 🚀 如何使用此仓库
 
@@ -61,6 +71,8 @@
 - [OWASP 官方文档](https://owasp.org/)
 - [HackTheBox](https://www.hackthebox.com/)
 - [TryHackMe](https://tryhackme.com/)
+- [PicoCTF](https://picoctf.org/)
+- [CTFtime](https://ctftime.org/)
 
 ---
 
